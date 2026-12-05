@@ -26,7 +26,7 @@ export const publications: Publication[] = [
       },
       {
         kind: "presentation",
-        href: "https://fileadmin.cs.lth.se/cs/Education/edan70/AIProjects/2023/slides/Jacob.pdf",
+        href: "https://drive.google.com/file/d/14oC31-tXGMIKdan7FnUXghe1z9klfgbl/view?usp=sharing",
       },
     ],
     abstract:

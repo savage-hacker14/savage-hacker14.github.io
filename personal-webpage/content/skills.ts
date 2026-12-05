@@ -3,7 +3,18 @@ import type { SkillGroup } from "@/lib/types";
 export const skills: SkillGroup[] = [
   {
     label: "Languages",
-    skills: ["Python", "C / C++", "MATLAB", "R", "Java", "TypeScript", "HTML", "Bash", "VHDL", "Scheme (R5RS)"],
+    skills: ["Python", "C / C++", "MATLAB", "R", "Java", "TypeScript", "HTML", "SQL", "Bash", "VHDL", "Scheme (R5RS)"],
+  },
+  {
+    label: "GenAI & LLM Orchestration",
+    skills: [
+      "Claude / Claude Code",
+      "OpenCode",
+      "Ollama",
+      "LangChain",
+      "FastMCP",
+      "Skills / Agents / Plugins"
+    ],
   },
   {
     label: "ML & Computer Vision",
@@ -15,7 +26,10 @@ export const skills: SkillGroup[] = [
       "GRIP",
       "Hugging Face",
       "CNNs",
-      "Transformers"
+      "Transformers",
+      "LSTMs",
+      "Tesseract",
+      "RapidOCR"
     ],
   },
   {
@@ -28,16 +42,22 @@ export const skills: SkillGroup[] = [
       "Git",
       "Docker",
       "REST APIs",
+      "MCPs",
       "Linux",
       "LaTeX"
     ],
   },
   {
-    label: "Hardware",
+    label: "Robotics",
     skills: [
       "Raspberry Pi",
       "Arduino",
-      "Dynamixel Servos"
+      "Dynamixel Servos",
+      "Clearpath Robotics",
+      "Networking",
+      "PX4 / ArduRover",
+      "MAVLink",
+      "QGroundControl"
     ],
   },
 ];
